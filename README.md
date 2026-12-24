@@ -33,6 +33,8 @@ In progress.
 
 ![Star schema model view](screenshots/model-view-star-schema.png)
 
+![Power Query Applied Steps](screenshots/power-query-applied-steps.png)
+
 
 ## Checklist
 
