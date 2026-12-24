@@ -31,6 +31,9 @@ In progress.
 - Star schema model: diabetic_data fact table with dimension tables, one-to-many, single cross-filter, foreign keys hidden
 - First DAX measures written (see dax-measures.md)
 
+![Star schema model view](screenshots/model-view-star-schema.png)
+
+
 ## Checklist
 
 - [x] Power Query cleaning basics
@@ -39,6 +42,6 @@ In progress.
 - [x] Star schema modelling
 - [x] First DAX measures
 - [ ] Dashboard pages
-- [ ] Screenshots
+- [x] Screenshots
 - [ ] Insights/recommendations
 - [ ] SQL analysis
