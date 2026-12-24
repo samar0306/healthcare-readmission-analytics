@@ -1,2 +1,19 @@
-# healthcare-readmission-analytics
-SQL &amp; Power BI analysis of 101k hospital encounters — 30-day readmission drivers across 130 US hospitals
+# Healthcare Readmission Analytics
+
+SQL + Power BI analysis of the Diabetes 130-US Hospitals dataset (101,766 encounters, 1999-2008) to identify 30-day readmission drivers.
+
+## Business questions
+
+- What is the 30-day readmission rate by age group and diagnosis?
+- How do length of stay and prior visits relate to readmission?
+- Which admission sources and medication patterns carry higher risk?
+
+## Planned structure
+
+- `sql/` — cohort definition, cleaning, analysis
+- `powerbi/` — dashboard + screenshots
+- `insights.md` — findings and recommendations
+
+## Status
+
+In progress.
