@@ -1,0 +1,4 @@
+-- Healthcare readmission analytics — SQL practice (advanced)
+-- Planned patterns: cohort/retention analysis, funnel analysis,
+-- gaps and islands, anomaly detection, deduplication.
+-- Queries land here as they are written and checked.

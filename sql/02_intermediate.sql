@@ -1,0 +1,4 @@
+-- Healthcare readmission analytics — SQL practice (intermediate)
+-- Planned patterns: window functions (ROW_NUMBER, RANK, DENSE_RANK,
+-- LAG/LEAD, NTILE), CTEs, subqueries, self-joins for repeat patients.
+-- Queries land here as they are written and checked.
