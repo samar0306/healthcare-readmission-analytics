@@ -40,3 +40,20 @@
 - Teach-back: "In one line: at 3+ inpatient visits you review only 6.9% of cases and 26.40% of them are readmitted, but you catch just 15.9% of all readmissions. For the interview: there's no single "best" rule. It depends on how many cases the team can handle, and these rules still need testing on new data. In financial crime work, the similar question is which alert threshold to set."
 
 ![Dashboard Page 2](screenshots/healthcare-page2-2027-01-02.png)
+
+
+### 2027-01-02 — Dashboard Page 3 complete (case review queue)
+
+- Dashboard Page 3 complete (case review queue). Screenshot: `screenshots/healthcare-page3-2027-01-02.png`
+- Navigation: Risk Overview / Review Rules / Case Review
+- KPI cards: Encounters 9,228; Distinct Patients 4,987 flagged for case review (3+ prior inpatient visits or 2+ emergency visits)
+- Readmission Rate by Review Tier: Both 34.16%, Inpatient only 24.73%, Emergency only 15.49%, compared with a baseline of 11.39%
+- Risk grid: prior inpatient visits vs prior emergency visits
+- Flagged encounters by discharge disposition — mostly discharged home
+- Repeat patients: 297 patients with 5+ stays, accounting for 2,314 stays
+- Decomposition tree by review tier and age group
+- Still pending: case list / drill-through
+- Teach-back: the three pages answer, in order, where the risk is -> which rule flags it -> which cases to review. Interview line: "I'd review cases with both signals first, and look at repeat patients as a whole rather than stay by stay."
+- Upfront note: this is healthcare, not fraud, and the review rule is still untested on new cases.
+
+![Dashboard Page 3](screenshots/healthcare-page3-2027-01-02.png)
